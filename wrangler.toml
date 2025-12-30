@@ -1,0 +1,10 @@
+name = "iss-urine-api"
+main = "src/index.ts"
+compatibility_date = "2025-12-20"
+
+kv_namespaces = [
+  { binding = "URINE_TANK", id = "ed7a7bbb44d149909c2c6be138621ff7" }
+]
+
+[triggers]
+crons = ["*/5 * * * *"]
